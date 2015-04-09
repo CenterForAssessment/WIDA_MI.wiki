@@ -61,12 +61,12 @@ save(WIDA_MI_Data_LONG_2014, file="Data/WIDA_MI_Data_LONG_2014.Rdata")
 The base data file provided by MDE for SGP analyses ```ELPAtoWIDA2.txt``` was a text (pipe '|') delimited file conforming to the following data schema.
 
 |Field|Description|Type|
-|--------------|---------|
-ID|Unique student identification number.|Character|
-Assessment|MI-Access, 2013 and prior, or WIDA, 2014 and later.|Character|
-CONTENT_AREA|Content area of assessment. READING for all students.|Character|
-YEAR|The year associated with the assessment. For example, 2014.|Character|
-GRADE|The grade level associated with the assessment. Currently 0 to 12.|Character|
-SCALE_SCORE|The scale score received by the student|Numeric|
-VALID_CASE|Internal VALID_CASE indicator. Set to VALID_CASE unless otherwise specified.|Character|
-ACHIEVEMENT_LEVEL|The achievement level associated the students scale score.|Character|
+|-----|-----------|----|
+|ID|Unique student identification number.|Character|
+|Assessment|MI-Access, 2013 and prior, or WIDA, 2014 and later.|Character|
+|CONTENT_AREA|Content area of assessment. READING for all students.|Character|
+|YEAR|The year associated with the assessment. For example, 2014.|Character|
+|GRADE|The grade level associated with the assessment. Currently 0 to 12.|Character|
+|SCALE_SCORE|The scale score received by the student|Numeric|
+|VALID_CASE|Internal VALID_CASE indicator. Set to VALID_CASE unless otherwise specified.|Character|
+|ACHIEVEMENT_LEVEL|The achievement level associated the students scale score.|Character|
